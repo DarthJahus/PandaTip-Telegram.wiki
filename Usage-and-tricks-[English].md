@@ -20,12 +20,31 @@ Once you have some pandas, share them with your friends.
 Use `/tip <user> <amount>`
 Make sure to correctly tag your the person you are tipping.
 
+ℹ️ You can tip multiple users at the same time, as long as the number of tagged users matches the number of provided amounts.
+> 
+> Example:
+> 
+> `/tip user1 amount1 user2 amount2 user3 amount3 ...`
+
+ℹ️ You can specify amount before tagging the user. And in a multi-tip, you can be free to specify amount wherever you want, as long as the amounts and users match.
+> 
+> Examples:
+>
+> `/tip amount1 user1`
+>
+> `/tip amount1 user1 user2 amount2 user3 user4 amount3 amount4 ...`
+
 ---
 
 ## 🌐 Withdrawal
 Need to withdraw to your PandaBank?
 Use `/withdraw <address> <amount>`
 Please double check your address before submitting, as we cannot undo that process.
+
+ℹ️ You can provide the amount before the address.
+>
+> Example:
+> `/withdraw amount address`
 
 ---
 
