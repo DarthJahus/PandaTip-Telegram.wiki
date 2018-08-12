@@ -3,7 +3,7 @@
 * [💰 Get started](#-get-started)
 * [💁 Tipping](#-tipping)
 * [🌐 Withdrawal](#-withdrawal)
-* [⁉️ Troubleshooting](#-troubleshooting)
+* [⁉ Troubleshooting](#-troubleshooting)
 
 ## 💰 Get started
 
@@ -20,13 +20,13 @@ Once you have some pandas, share them with your friends.
 Use `/tip <user> <amount>`
 Make sure to correctly tag your the person you are tipping.
 
-ℹ️ You can tip multiple users at the same time, as long as the number of tagged users matches the number of provided amounts.
+ℹ You can tip multiple users at the same time, as long as the number of tagged users matches the number of provided amounts.
 > 
 > Example:
 > 
 > `/tip user1 amount1 user2 amount2 user3 amount3 ...`
 
-ℹ️ You can specify amount before tagging the user. And in a multi-tip, you can be free to specify amount wherever you want, as long as the amounts and users match.
+ℹ You can specify amount before tagging the user. And in a multi-tip, you can be free to specify amount wherever you want, as long as the amounts and users match.
 > 
 > Examples:
 >
@@ -41,14 +41,14 @@ Need to withdraw to your PandaBank?
 Use `/withdraw <address> <amount>`
 Please double check your address before submitting, as we cannot undo that process.
 
-ℹ️ You can provide the amount before the address.
+ℹ You can provide the amount before the address.
 >
 > Example:
 > `/withdraw amount address`
 
 ---
 
-## ⁉️ Troubleshooting
+## ⁉ Troubleshooting
 
 ### Account migration
 
@@ -56,7 +56,7 @@ If you recently created a @username on Telegram, you may have noticed that your 
 
 Don't panic! You can easily get back your pandacoins by using the `/scavenge` command in private. All your funds will then be moved from your UserID-based account to your @username-based account.
 
-ℹ️ You need at least 5 pandacoins in your old account to scavenge it.
+ℹ You need at least 5 pandacoins in your old account to scavenge it.
 
 ### Changing account
 
@@ -78,5 +78,5 @@ You may contact admins in case you can prove precedent ownership of the @usernam
 
 In case you delete your Telegram account and you've had a @username, you can create a new Telegram account with the _same_ @username and have access to your funds. If another user takes over your @username, he will have full access to your account on PandaTip (see [Losing @username](#losing-username)).
 
-In case you delete your Telegram account and you've had no @username (which means that your PandaTip account was tied to your UserID), you lose access to that account with no possible recovery (unless you can _prove_ ownership of the old username to the bot's admins).
+In case you delete your Telegram account and you've had no @username (which means that your PandaTip account was tied to your UserID), you lose access to that account with no possible recovery (unless you can _prove_ ownership of the old UserID to the bot's admins).
 
