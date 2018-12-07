@@ -36,6 +36,28 @@ Make sure to correctly tag your the person you are tipping.
 
 ---
 
+## 🌧 Rain
+🆕 It is now possible to rain on active users!
+
+Use `/rain <amount> [count]`
+
+The bot will send `amount` to each active member in the queue.
+
+* Maximum members count is 30 by default (used if `count` isn't specified);
+* Minimum rain amount is 10 PND per user by default;
+* Minimum members count is 5 by default.
+
+If you specify `count`, the bot will rain on that many members, or if less members are active, on as many active there are.
+
+>
+> Examples:
+>
+> `/rain 200`
+>
+> `/rain 100 15`
+
+---
+
 ## 🌐 Withdrawal
 Need to withdraw to your PandaBank?
 Use `/withdraw <address> <amount>`

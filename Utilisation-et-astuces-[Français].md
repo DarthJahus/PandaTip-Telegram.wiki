@@ -36,6 +36,31 @@ Assurez-vous d'identifier correctement la personne que vous tipez.
 
 ---
 
+## 🌧 Pluie
+
+🆕 Il est désormais possible de faire pleuvoir sur les membres actifs.
+ 
+Utilisez `/rain <amount> [count]`
+
+Le bot enverra `amount` à chaque membre actif présent dans la file d'attente.
+
+* Le nombre maximal de membres actifs est 30, par défaut (il sera utilisé si `count` n'est pas spécifié);
+* Le montant minimal par utilisateur est de 10 PND, par défaut;
+* Le nombre minimal de membres pour une pluie est de 5, par défaut.
+
+Si vous spécifiez le nombre de membres à toucher avec la pluie,
+le bot fera pleuvoir sur autant d'utilisateurs, ou, si moins d'utilisateurs sont actifs,
+sur autant d'utilisateurs actifs qu'il y a.
+
+>
+> Examples:
+>
+> `/rain 200`
+>
+> `/rain 100 15`
+
+---
+
 ## 🌐 Retraits
 Besoin de retirer vos pandacoins ?
 Utilisez `/withdraw <address> <amount>`
