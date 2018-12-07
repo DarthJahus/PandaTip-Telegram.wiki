@@ -2,14 +2,18 @@
 
 * [💰 Prise en main](#-prise-en-main)
 * [💁 Tiper](#-tiper)
+* [🌧 Pluie](#🌧-pluie)
 * [🌐 Retraits](#-retraits)
 * [⁉ Solutions](#-solutions)
 
 ## 💰 Prise en main
 
 Créez une adresse de dépôt ou demandez à un ami de vous envoyer quelques pandas.
+
 Utilisez `/deposit` ou `/address` en privé pour obtenir votre adresse sur le bot.
+
 Ceci fait, vous pouvez envoyer des fonds à cette adresse de la même façon que vous le faites avec votre PandaBank.
+
 Utilisez `/balance` en privé pour savoir combien de pandacoins vous possédez dans votre compte.
 
 ---
@@ -62,8 +66,11 @@ sur autant d'utilisateurs actifs qu'il y a.
 ---
 
 ## 🌐 Retraits
+
 Besoin de retirer vos pandacoins ?
+
 Utilisez `/withdraw <address> <amount>`
+
 Veuillez bien vérifier votre adresse avant de soumettre votre requête. Cette action ne peut pas être annulée.
 
 ℹ Vous pouvez fournir le montant avant l'adresse.
@@ -90,8 +97,8 @@ Vos pandacoins sont liés à votre @username ou, si vous n'en avez pas, à votre
 Dans ce cas, vous pouvez :
 
 1. Avec votre nouveau @username, demander une nouvelle adresse de dépôt au bot ;
-2. Remettre votre ancien @username, et retirer tous vos fonds en spécifiant la nouvelle adresse comme adresse de destination;
-3. Remettre votre nouveau @username et vérifier que vos pandacoins ont bien été transférés.
+1. Remettre votre ancien @username, et retirer tous vos fonds en spécifiant la nouvelle adresse comme adresse de destination;
+1. Remettre votre nouveau @username et vérifier que vos pandacoins ont bien été transférés.
 
 ### Perte de @username
 

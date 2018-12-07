@@ -2,14 +2,18 @@
 
 * [💰 Get started](#-get-started)
 * [💁 Tipping](#-tipping)
+* [🌧 Rain](#-rain)
 * [🌐 Withdrawal](#-withdrawal)
 * [⁉ Troubleshooting](#-troubleshooting)
 
 ## 💰 Get started
 
 Create a deposit address or ask a friend to send you some pandas.
+
 Use `/deposit` or `/address` in private to know your own address on the bot.
+
 Then you can send funds to that address the same way as you usually transfer funds with your PandaBank.
+
 Use `/balance` in private to know how much Pandacoin you have got in your account.
 
 ---
@@ -59,8 +63,11 @@ If you specify `count`, the bot will rain on that many members, or if less membe
 ---
 
 ## 🌐 Withdrawal
+
 Need to withdraw to your PandaBank?
+
 Use `/withdraw <address> <amount>`
+
 Please double check your address before submitting, as we cannot undo that process.
 
 ℹ You can provide the amount before the address.
@@ -87,8 +94,8 @@ Your pandacoins are tied to your @username or, if you have none, to your Telegra
 In this case, you can:
 
 1. With your new @username, ask the bot for a deposit address;
-2. Switch to your old @username, withdraw your funds to your new deposit address;
-3. Switch back to your new @username and check that your pandacoins have been correctly transfered.
+1. Switch to your old @username, withdraw your funds to your new deposit address;
+1. Switch back to your new @username and check that your pandacoins have been correctly transfered.
 
 ### Losing @username
 
